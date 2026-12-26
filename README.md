@@ -84,20 +84,12 @@ Technologies: Kotlin · Jetpack Compose · Material 3
 
 📊 GitHub Statistics | إحصائيات GitHub
 
+
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hdhdocn76-netizen&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="100%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdhdocn76-netizen&layout=compact&theme=midnight-purple&hide_border=true" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hdhdocn76-netizen&show_icons=true&theme=midnight-purple&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdhdocn76-netizen&layout=compact&theme=midnight-purple&hide_border=true" height="165"/>
 </div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hdhdocn76-netizen&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdhdocn76-netizen&layout=compact&theme=midnight-purple&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hdhdocn76-netizen&show_icons=true&theme=midnight-purple&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdhdocn76-netizen&layout=compact&theme=midnight-purple&hide_border=true" height="165" />
-</p>
 
 📬 Connect With Me | تواصل معي
 
