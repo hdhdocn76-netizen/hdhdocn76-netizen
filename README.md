@@ -51,7 +51,7 @@ A bilingual Arabic and English AI platform for conversations, personal projects,
 
 منصة ذكاء اصطناعي ثنائية اللغة (العربية والإنجليزية) للمحادثات والمشاريع الشخصية وتحليل الملفات.
 
-Explore AB AI →
+[Explore AB AI →](https://github.com/hdhdocn76-netizen/AB-AI)
 
 ⸻
 
@@ -63,7 +63,7 @@ An Android application project focused on smart operations and modern digital ex
 
 Technologies: Kotlin · Jetpack Compose · Material 3
 
-Explore MADAR AI →
+[Explore MADAR AI →](https://github.com/hdhdocn76-netizen/MADAR-AI-Android)
 
 ⸻
 
