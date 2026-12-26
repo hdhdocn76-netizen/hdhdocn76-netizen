@@ -22,7 +22,7 @@ I'm a developer interested in artificial intelligence, software development, and
 
 I enjoy turning ideas into practical products through technology, creativity, and continuous learning.
 
-مطور مهتم بالذكاء الاصطناعي، وبناء التطبيقات والمنصات الرقمية، وتصميم تجارب مستخدم حديثة ومبتكرة.
+مطور مهتم بالذكاء الاصطناعي، وتطوير البرمجيات، وبناء المنصات الرقمية، وتصميم تجارب مستخدم عصرية ومبتكرة.
 
 ---
 
