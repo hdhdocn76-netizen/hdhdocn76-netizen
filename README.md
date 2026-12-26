@@ -1,83 +1,95 @@
-# 👋 Hi, I'm Abdulrahman
+ <div align="center">
 
-<h1 align="center">ABDULRAHMAN</h1>
+💜 ABDULRAHMAN
 
-<h3 align="center">AI Developer | Digital Creator | Technology Enthusiast</h3>
+AI DEVELOPER | DIGITAL CREATOR
 
-<p align="center">
-  Building intelligent platforms, modern applications, and innovative digital experiences.
-</p>
+Building Intelligent Platforms & Modern Digital Experiences
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-Developer-9B59FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Creative-Builder-171717?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Technology-Innovation-9B59FF?style=for-the-badge" />
-</p>
+مطور مهتم بالذكاء الاصطناعي وبناء البرمجيات والمنصات الرقمية المبتكرة.
 
----
+</div>
 
-## 🚀 About Me | نبذة عني
+⸻
 
-I'm a developer interested in artificial intelligence, software development, and modern digital experiences.
+👨‍💻 About Me | نبذة عني
 
-I enjoy turning ideas into practical products through technology, creativity, and continuous learning.
+English
 
-مطور مهتم بالذكاء الاصطناعي، وتطوير البرمجيات، وبناء المنصات الرقمية، وتصميم تجارب مستخدم عصرية ومبتكرة.
+I’m Abdulrahman, a developer passionate about artificial intelligence, software development, and digital innovation.
 
----
+I enjoy transforming ideas into practical digital products, building intelligent applications, and exploring modern technologies.
 
-## 🛠️ Technologies & Tools
+العربية
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,kotlin,github,supabase" />
-</p>
+أنا عبد الرحمن، مطور مهتم بالذكاء الاصطناعي وتطوير البرمجيات والابتكار الرقمي.
 
-- Frontend Development
-- AI-powered Applications
-- Android Development
-- Database & Backend Integration
-- UI/UX Design
+أعمل على تحويل الأفكار إلى منتجات رقمية عملية، وبناء تطبيقات ذكية ومنصات حديثة، واستكشاف التقنيات الجديدة.
 
----
+⸻
 
-## 💜 Featured Projects
-
-### 1. AB AI
-A bilingual AI platform designed for intelligent conversations, personal projects, and file analysis.
-
-🔗 [View AB AI Repository](https://github.com/hdhdocn76-netizen/AB-AI)
-
-### 2. MADAR AI | مدار الذكي
-An Android application concept focused on smart operations and connected digital experiences.
-
-🔗 [View MADAR AI Repository](https://github.com/hdhdocn76-netizen/MADAR-AI-Android)
-
----
-
-## 📊 GitHub
+🛠️ Technologies & Tools | التقنيات والأدوات
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hdhdocn76-netizen&show_icons=true&theme=midnight-purple&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,kotlin,supabase,github" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdhdocn76-netizen&layout=compact&theme=midnight-purple&hide_border=true" />
-</p>
+* HTML & CSS
+* JavaScript & TypeScript
+* React
+* Kotlin & Android Development
+* Supabase & Backend Integration
+* Git & GitHub
 
----
+⸻
 
-## 📬 Connect With Me
+🚀 Featured Projects | مشاريعي
 
-- 📧 Email: djuyyff@gmail.com
-- 📸 Instagram: [@abdo5102abdo](https://www.instagram.com/abdo5102abdo/)
-- 💻 GitHub: [hdhdocn76-netizen](https://github.com/hdhdocn76-netizen)
+💜 AB AI — Intelligent AI Platform
 
----
+A bilingual Arabic and English AI platform for conversations, personal projects, and intelligent file analysis.
 
-<p align="center">
-  <b>Building Ideas. Creating Technology. Shaping the Future.</b>
-</p>
+منصة ذكاء اصطناعي ثنائية اللغة (العربية والإنجليزية) للمحادثات والمشاريع الشخصية وتحليل الملفات.
 
-<p align="center">
-  💜 Powered by curiosity and innovation.
-</p>
+Explore AB AI →
+
+⸻
+
+🌐 MADAR AI | مدار الذكي
+
+An Android application project focused on smart operations and modern digital experiences.
+
+مشروع تطبيق أندرويد يركز على العمليات الذكية والتجارب الرقمية الحديثة.
+
+Technologies: Kotlin · Jetpack Compose · Material 3
+
+Explore MADAR AI →
+
+⸻
+
+📊 GitHub Statistics | إحصائيات GitHub
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=hdhdocn76-netizen&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdhdocn76-netizen&layout=compact&theme=midnight-purple&hide_border=true" width="100%" />
+</div>
+
+⸻
+
+📬 Connect With Me | تواصل معي
+
+* 📧 Email: djuyyff@gmail.com
+* 📸 Instagram: @abdo5102abdo
+* 💻 GitHub: hdhdocn76-netizen
+
+⸻
+
+<div align="center">
+
+💜 Building Ideas. Creating Technology. Shaping the Future.
+
+بناء الأفكار، وابتكار التكنولوجيا، وصناعة المستقبل.
+
+Powered by curiosity & innovation.
+
+</div>
