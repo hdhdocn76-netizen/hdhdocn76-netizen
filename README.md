@@ -2,6 +2,10 @@
 
 💜 ABDULRAHMAN
 
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=hdhdocn76-netizen&label=PROFILE+VIEWS&color=8A2BE2&style=flat" />
+</p>
+
 AI DEVELOPER | DIGITAL CREATOR
 
 Building Intelligent Platforms & Modern Digital Experiences
